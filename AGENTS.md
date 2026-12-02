@@ -26,3 +26,10 @@ This is an Android app that bridges a Nordic UART BLE service to a TCP socket, i
 - Inspect the Gradle configuration, Android permissions, BLE GATT lifecycle, and TCP threading before changing connection behavior.
 - Test framing, reconnects, disconnect cleanup, and socket lifecycle with host-side tests or mocks. Android emulators may not reproduce a physical BLE adapter/device path; verify BLE behavior on a real supported Android device when needed.
 - Preserve compatibility with the upstream Nordic UART service and the documented TCP port/ADB-forwarding workflow.
+
+## Regular upstream review
+
+- This repository contains forked or adapted upstream code. At the start of work that touches inherited code, check the parent project's current development branch, recent commits, tags/releases, changelog, and contribution guidance.
+- Review upstream currency at least monthly while the fork is active, and again before releases or major integrations. Record the date and exact upstream ref reviewed, relevant changes, and whether each was adopted, deferred, or rejected with a reason.
+- Compare before syncing. Prefer focused backports or cherry-picks; do not blindly merge upstream or discard local adaptations. Verify API/build compatibility and run the affected tests after each adopted change.
+- Send generally useful fixes to the owning upstream project when appropriate, preserving licensing and attribution. Link relevant upstream issues, pull requests, and source commits in the handoff.
