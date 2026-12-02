@@ -72,5 +72,6 @@ This is an Android app that bridges a Nordic UART BLE service to a TCP socket, i
 - Preserve compatibility with the upstream Nordic UART service and the documented TCP port/ADB-forwarding workflow.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent/source repository is `flowswitch/nRFUARTBridge`.
 
 Apply section 6 to each fork parent, copied implementation, vendor tree, submodule, patch series, and material dependency actually used here. Identify the real source and exact revision before recording it.
